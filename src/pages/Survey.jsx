@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "../styles/Survey.css";
 
 function Survey() {
   const [submitted, setSubmitted] = useState(false);
@@ -11,9 +12,9 @@ function Survey() {
   if (submitted) {
     return (
       <div className="page">
-        <div className="card-box">
+        <div className="card-box survey-container">
           <h1>Thank you!</h1>
-          <p>Your feedback helps us improve the PokéFinds experience.</p>
+          <p>Your feedback helps us make PokéFinds even better.</p>
         </div>
       </div>
     );
@@ -21,40 +22,37 @@ function Survey() {
 
   return (
     <div className="page">
-      <div className="card-box">
+      <div className="card-box survey-container">
         <h1>Tell Us About Your Visit</h1>
         <p>
-          We would love to hear about your shopping adventure. Your feedback
-          helps us make PokéFinds better.
+          We would love to hear about your shopping adventure. Your feedback helps us improve PokéFinds for fellow trainers.
         </p>
 
         <form onSubmit={handleSubmit}>
-          <label>
-            How would you rate your experience?
+        <div className="survey-group">
+            <label>How would you rate your experience?</label>
+
             <select required>
-              <option value="">Choose a rating</option>
-              <option value="5">5 - Excellent</option>
-              <option value="4">4 - Good</option>
-              <option value="3">3 - Okay</option>
-              <option value="2">2 - Poor</option>
-              <option value="1">1 - Very Poor</option>
+            <option value="">Choose a rating</option>
+            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4">⭐⭐⭐⭐ Good</option>
+            <option value="3">⭐⭐⭐ Okay</option>
+            <option value="2">⭐⭐ Poor</option>
+            <option value="1">⭐ Very Poor</option>
             </select>
-          </label>
+        </div>
 
-          <br />
-          <br />
-
-          <label>
+        <div className="survey-group">
+            <label>
             What products would you like to see next?
-            <textarea rows="5" required></textarea>
-          </label>
+            </label>
 
-          <br />
-          <br />
+            <textarea />
+        </div>
 
-          <button className="btn-main" type="submit">
+        <button className="btn-main">
             Submit Feedback
-          </button>
+        </button>
         </form>
       </div>
     </div>

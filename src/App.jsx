@@ -10,11 +10,13 @@ import Cart from "./pages/Cart";
 import Checkout from "./pages/Checkout";
 import Confirmation from "./pages/Confirmation";
 import Survey from "./pages/Survey";
+import Breadcrumbs from "./components/Breadcrumbs";
 
 function App() {
   return (
     <BrowserRouter>
       <Navbar />
+      <Breadcrumbs />
 
       <main>
         <Routes>

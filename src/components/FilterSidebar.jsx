@@ -24,7 +24,7 @@ function FilterSidebar({
 
       <div className="filter-group">
         <h4>Category</h4>
-        {["Plushie", "Figure", "Clothing", "Card"].map(
+        {["Plushie", "Figure", "Clothing", "Cards"].map(
           (category) => (
             <label key={category}>
               <input

@@ -2,6 +2,7 @@ import { useParams, Link } from "react-router-dom";
 import { useContext } from "react";
 import products from "../data/products";
 import { CartContext } from "../context/CartContext";
+import "../styles/ProductDetails.css";
 
 function ProductDetails() {
   const { id } = useParams();
@@ -20,7 +21,7 @@ function ProductDetails() {
 
   return (
     <div className="page">
-      <div className="card-box">
+      <div className="card-box product-details">
         <img src={product.image} alt={product.name} style={{ width: "100%" }} />
 
         <h1>{product.name}</h1>

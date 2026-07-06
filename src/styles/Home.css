@@ -5,12 +5,26 @@
 .hero {
   text-align: center;
   padding: 90px 10%;
-  background-color: #ffcb05;
+  /* background-color: #ffcb05; */
+  background-image: url("../assets/bgSky.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 500px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 90px 10%;
 }
 
 .hero h1 {
   font-size: 3rem;
-  color: #2a75bb;
+  color: black;
 }
 
 .hero p {

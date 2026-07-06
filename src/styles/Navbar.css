@@ -2,15 +2,16 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #2a75bb;
+  background-color: #d97a82;
   padding: 18px 8%;
 }
 
 .logo {
-  color: white;
+  color: black;
   font-size: 1.6rem;
   font-weight: bold;
   text-decoration: none;
+  font-family: Geist Pixel, serif;
 }
 
 .nav-links {
@@ -22,14 +23,15 @@
   display: flex;
   align-items: center;
   gap: 5px; 
-  color: white;
+  color: black;
   text-decoration: none;
   font-weight: 500;
 }
 
 .nav-links a:hover {
-  color: #ffcb05;
+  color: #447cc0;
 }
+
 
 .nav-icon {
   display: none;
