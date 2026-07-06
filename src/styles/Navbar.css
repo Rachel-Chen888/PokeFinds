@@ -1,0 +1,59 @@
+.site-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2a75bb;
+  padding: 18px 8%;
+}
+
+.logo {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  display: flex;
+  align-items: center;
+  gap: 5px; 
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #ffcb05;
+}
+
+.nav-icon {
+  display: none;
+}
+
+.cart-count-mobile {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .nav-text {
+    display: none;
+  }
+
+  .nav-icon {
+    display: block;
+    font-size: 1.3rem;
+  }
+  
+  .cart-count-mobile {
+    display: inline;
+    margin-left: 4px;
+    font-size: 0.9rem;
+  }
+}
+
+ 

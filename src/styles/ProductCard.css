@@ -1,0 +1,38 @@
+.product-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.09);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.product-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.details-link {
+  color: #2a75bb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.type-badge {
+  display: inline-block;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.product-card p {
+  margin: 6px 0;
+}

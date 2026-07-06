@@ -1,0 +1,27 @@
+.progress-steps {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.step {
+  text-align: center;
+  flex: 1;
+  color: gray;
+}
+
+.step span {
+  display: inline-block;
+  background-color: #ddd;
+  padding: 10px 15px;
+  border-radius: 50%;
+}
+
+.step.active {
+  color: #2a75bb;
+  font-weight: bold;
+}
+
+.step.active span {
+  background-color: #ffcb05;
+}

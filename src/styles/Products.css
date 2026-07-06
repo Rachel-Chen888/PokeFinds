@@ -1,0 +1,22 @@
+.products-page h1 {
+  color: #2a75bb;
+}
+
+.products-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 800px) {
+  .products-layout {
+    grid-template-columns: 1fr;
+  }
+}

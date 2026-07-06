@@ -1,0 +1,19 @@
+.checkout-form {
+  max-width: 600px;
+  margin: auto;
+}
+
+.checkout-form label {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: bold;
+}
+
+.checkout-form input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}

@@ -1,0 +1,25 @@
+.filter-sidebar {
+  background-color: white;
+  padding: 20px;
+  border-radius: 16px;
+  height: fit-content;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.09);
+}
+
+.filter-group {
+  margin-bottom: 22px;
+}
+
+.filter-group h4 {
+  margin-bottom: 8px;
+  color: #2a75bb;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.filter-group input {
+  margin-right: 8px;
+}
